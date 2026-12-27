@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-label="Lian Li Lancool 216">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1f2937"/>
+      <stop offset="55%" stop-color="#475569"/>
+      <stop offset="100%" stop-color="#0b0a16"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="78%" cy="22%" r="55%">
+      <stop offset="0%" stop-color="#cbd5e1" stop-opacity=".45"/>
+      <stop offset="100%" stop-color="#cbd5e1" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <rect width="800" height="500" fill="url(#glow)"/>
+  <circle cx="684" cy="82" r="128" fill="#cbd5e1" opacity=".12"/>
+  <circle cx="112" cy="122" r="72" fill="#cbd5e1" opacity=".08"/>
+  <g transform="translate(0 6)"><rect x="290" y="154" width="220" height="194" rx="14" fill="#0c0a18" stroke="#cbd5e1" stroke-width="4"/><rect x="318" y="180" width="164" height="142" rx="9" fill="#475569" opacity=".45"/><circle cx="400" cy="224" r="27" fill="none" stroke="#cbd5e1" stroke-width="5" opacity=".75"/><circle cx="400" cy="294" r="27" fill="none" stroke="#cbd5e1" stroke-width="5" opacity=".75"/><circle cx="364" cy="174" r="3" fill="#cbd5e1"/><circle cx="378" cy="174" r="3" fill="#cbd5e1"/></g>
+  <rect x="48" y="42" width="196" height="32" rx="16" fill="#0b0a16" opacity=".6"/>
+  <text x="146" y="63" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="1.5" fill="#cbd5e1">CASE</text>
+  <text x="56" y="386" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="800" fill="#ffffff">Lian Li Lancool 216</text>
+  <text x="56" y="466" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="600" letter-spacing="1.2" fill="#ffffff" opacity=".7">KOLARKHOSHA  •  PC PARTS</text>
+</svg>
